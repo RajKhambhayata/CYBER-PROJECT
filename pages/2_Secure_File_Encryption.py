@@ -7,29 +7,30 @@ st.set_page_config(page_title="Secure File Center", page_icon="🔐", layout="wi
 st.markdown("""
 <style>
 @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&family=Inter:wght@400;500;600&display=swap');
+:root {
+    --bg: #05080f;
+    --panel: rgba(13, 20, 35, 0.7);
+    --panel-border: rgba(255, 255, 255, 0.08);
+    --primary: #00f2ff;
+    --text: #e2e8f0;
+    --glass: blur(12px);
+    --radius: 24px;
+}
 html, body, [data-testid="stAppViewContainer"] {
-    background: linear-gradient(180deg, #0b1220 0%, #0f1726 100%) !important;
-    color: #edf3ff;
+    background: radial-gradient(circle at 50% -20%, #1a2a4a 0%, #05080f 80%) !important;
+    color: var(--text);
 }
-.block-container {
-    padding-top: 3rem !important;
-    max-width: 1480px;
-    padding-bottom: 2rem;
-}
+.block-container {padding-top: 2rem !important; max-width: 1440px;}
 .card {
-    background: linear-gradient(180deg, rgba(19,28,46,.96), rgba(16,24,39,.96));
-    border: 1px solid rgba(255,255,255,.07);
-    border-radius: 22px;
-    padding: 1.2rem 1.25rem;
-    margin-bottom: 1rem;
-    box-shadow: 0 18px 50px rgba(0,0,0,.24);
+    background: var(--panel);
+    border: 1px solid var(--panel-border);
+    border-radius: var(--radius);
+    backdrop-filter: var(--glass);
+    padding: 1.5rem;
+    margin-bottom: 1.5rem;
 }
-h1, h2, h3 {
-    font-family: 'Plus Jakarta Sans', sans-serif !important;
-}
-p, span, label, div {
-    font-family: 'Inter', sans-serif;
-}
+h1,h2,h3 {font-family:'Plus Jakarta Sans', sans-serif !important; color: #fff;}
+p, span, label, div {font-family: 'Inter', sans-serif;}
 </style>
 """, unsafe_allow_html=True)
 
