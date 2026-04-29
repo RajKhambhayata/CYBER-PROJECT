@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*$py.class
+.streamlit/
+.env
+.venv/
+venv/
+ENV/
+build/
+dist/
+*.bak
+*.swp
